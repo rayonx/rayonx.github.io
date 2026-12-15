@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ray • Software engineer and founder of MechaCraft</title>
+    <meta
+      name="description"
+      content="I’m Ray, a software engineer in Kuala Lumpur. I build software at MechaCraft, build products with AI and unwind by tinkering with my homelab."
+    />
+    <link rel="canonical" href="https://ray.computer/" />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ray.computer/" />
+    <meta property="og:title" content="Hey, I’m Ray." />
+    <meta
+      property="og:description"
+      content="Software engineer and founder of MechaCraft in Kuala Lumpur. Building products with AI and tinkering with a homelab."
+    />
+    <meta property="og:image" content="https://ray.computer/assets/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="A vintage smiling computer with a mug of coffee and a sleeping cat for ray.computer."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@raydotcomputer" />
+    <meta name="theme-color" content="#181a1d" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body>
+    <div class="wrap" id="top">
+      <header>
+        <a class="brand" href="#top">ray.computer</a>
+        <div class="header-right">
+          <span class="clock-wrap">
+            <span class="city">Kuala Lumpur</span><span class="short">KL</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <time></time>
+          </span>
+          <button
+            hidden
+            class="mode-btn"
+            type="button"
+            aria-label="Light mode"
+            aria-pressed="false"
+            title="Light mode"
+          >
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.4" />
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5" />
+            </svg>
+            <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.9 13.4a9.1 9.1 0 1 1-10.3-10.3 7 7 0 0 0 10.3 10.3Z" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" aria-label="Introduction">
+          <div>
+            <h1>Hey, I’m Ray<span class="dot">.</span></h1>
+            <p class="lead">
+              Software engineer and founder of <a href="https://mecha.my/">MechaCraft</a> in Kuala Lumpur. I build products with AI and unwind by tinkering with my homelab.
+            </p>
+            <nav class="actions" aria-label="Links">
+              <a class="btn btn-primary" href="https://mecha.my/#contact">Contact <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="btn" href="https://github.com/rayonx">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="btn" href="https://www.linkedin.com/in/rayyyyy/">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="btn" href="https://x.com/raydotcomputer">X <span class="arrow" aria-hidden="true">↗</span></a>
+            </nav>
+          </div>
+
+          <div class="desk-card">
+            <button class="computer" type="button" disabled aria-label="Change computer screen expression">
+              <img class="mac" src="assets/desktop.png" width="175" height="156" alt="A vintage computer with a mug of coffee and a sleeping cat" />
+              <img class="face is-active" src="assets/smile.png" width="175" height="156" alt="" />
+              <img class="face" src="assets/heart.png" width="175" height="156" alt="" />
+              <img class="face" src="assets/prompt.png" width="175" height="156" alt="" />
+            </button>
+          </div>
+        </section>
+
+        <section aria-labelledby="projects-heading">
+          <div class="section-head">
+            <h2 id="projects-heading" class="section-label">Things I’m building</h2>
+          </div>
+
+          <div class="projects">
+            <article class="card">
+              <a
+                class="shot-btn screenshot"
+                href="assets/jalan.jpg"
+                aria-label="Screenshot of Jalan"
+                data-alt="Jalan offline turn-by-turn navigation screen showing lane guidance for Jalan Lagoon Timur"
+              >
+                <img src="assets/jalan.jpg" alt="Jalan offline navigation screenshot" loading="lazy" />
+              </a>
+              <div class="card-body">
+                <div class="card-top">
+                  <h3>Jalan</h3>
+                  <a href="https://jalan.asia/">jalan.asia <span aria-hidden="true">↗</span></a>
+                </div>
+                <p>Offline navigation for Malaysia and Singapore. Miss an exit and your phone works out a new route without a data connection.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a
+                class="shot-btn screenshot"
+                href="assets/rewardlah.jpg"
+                aria-label="Screenshot of RewardLah"
+                data-alt="RewardLah online store and customer loyalty wallet showing vouchers and points"
+              >
+                <img src="assets/rewardlah.jpg" alt="RewardLah storefront and loyalty wallet screenshot" loading="lazy" />
+              </a>
+              <div class="card-body">
+                <div class="card-top">
+                  <h3>RewardLah</h3>
+                  <a href="https://rewardlah.com/">rewardlah.com <span aria-hidden="true">↗</span></a>
+                </div>
+                <p>One catalogue and loyalty programme for shops selling online and in person. Members keep vouchers and points in one wallet.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a
+                class="shot-btn screenshot"
+                href="assets/rakanboss.jpg"
+                aria-label="Screenshot of Rakan Boss"
+                data-alt="Rakan Boss payroll approval screen showing maker and checker sign-off before releasing the bank file"
+              >
+                <img src="assets/rakanboss.jpg" alt="Rakan Boss payroll approval screenshot" loading="lazy" />
+              </a>
+              <div class="card-body">
+                <div class="card-top">
+                  <h3>Rakan Boss</h3>
+                  <a href="https://rakanboss.com/">rakanboss.com <span aria-hidden="true">↗</span></a>
+                </div>
+                <p>Payroll software for Malaysian businesses. Calculates statutory deductions and keeps the bank file locked until team approval.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="lower" aria-label="About and contact">
+          <div class="panel">
+            <h2>About</h2>
+            <div class="story">
+              <p>I’ve been building websites since the GeoCities days.</p>
+              <p>I started my first company in my final year of uni (with 2 buddies) and later sold it. After that I spent three years as a tech lead at a Japanese HR software company.</p>
+              <p>I’ve been writing software professionally for over 12 years. Now I run MechaCraft in Kuala Lumpur.</p>
+            </div>
+          </div>
+
+          <div class="side-stack">
+            <div class="panel">
+              <div class="hm-head">
+                <h2 class="hm-title">housemonkey</h2>
+                <span class="pill">In progress</span>
+              </div>
+              <p class="side-copy">
+                Landlords and agents can screen tenants, collect rent and track repairs across their properties.
+              </p>
+            </div>
+
+            <div class="panel contact-panel">
+              <div>
+                <h2 class="contact-heading">Work together</h2>
+                <p class="side-copy">Building a product or AI system? Reach out through MechaCraft.</p>
+              </div>
+              <a class="contact-link" href="https://mecha.my/#contact">Get in touch at MechaCraft <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <span>ray.computer</span>
+        <span>Kuala Lumpur</span>
+      </footer>
+    </div>
+
+    <dialog>
+      <div class="dialog-bar">
+        <h2 id="dialog-title"></h2>
+        <button class="dialog-close" type="button" aria-label="Close screenshot">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>
